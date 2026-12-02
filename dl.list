@@ -3,7 +3,6 @@ DOMAIN-SUFFIX,fsm.name
 DOMAIN-SUFFIX,sehuatang.net
 DOMAIN-SUFFIX,javdb.com
 DOMAIN-SUFFIX,missav.com
-DOMAIN-SUFFIX,javdb.com
 DOMAIN-SUFFIX,javbus.com
 DOMAIN-SUFFIX,jable.tv
 DOMAIN-SUFFIX,v2aky.com
@@ -35,7 +34,10 @@ DOMAIN-SUFFIX,friday.tw
 DOMAIN-SUFFIX,viu.com
 DOMAIN-SUFFIX,kktv.me
 DOMAIN-SUFFIX,kktv.com.tw
-DOMAIN-SUFFIX,api.agentmail.to
+
+#AgentMail（邮箱收发 API + WebSocket，域名级匹配覆盖所有子域）
+DOMAIN-SUFFIX,agentmail.to
+DOMAIN-SUFFIX,agentmail.eu
 ;DOMAIN-SUFFIX,
 ;DOMAIN-SUFFIX,
 ;DOMAIN-SUFFIX,
